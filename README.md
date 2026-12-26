@@ -28,8 +28,5 @@ Random forest was the best model, with 96.28% accuracy, 96.88% precision, 94.45%
 - `model.pkl`: a lighter random forest (100 trees, 95.32% test accuracy) saved for the app
 - `requirements.txt`: the libraries the app needs
 
-## Run it
-
-Live app: PASTE YOUR STREAMLIT LINK HERE
-
-To run locally, install the requirements with `pip install -r requirements.txt` and start the app with `streamlit run app.py`. To rerun the analysis, open the notebook in Google Colab, upload `train.csv`, and run the cells from top to bottom.
+## Live app link
+- https://airline-satisfaction-mining.streamlit.app/
