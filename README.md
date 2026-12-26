@@ -22,7 +22,7 @@ Random forest was the best model, with 96.28% accuracy, 96.88% precision, 94.45%
 
 ## Files
 
-- `Untitled.ipynb`: the full project notebook (rename if you changed it)
+- `notebook.ipynb`: the full project notebook (rename if you changed it)
 - `train.csv`: the dataset
 - `app.py`: the Streamlit app that predicts satisfaction from passenger details
 - `model.pkl`: a lighter random forest (100 trees, 95.32% test accuracy) saved for the app
